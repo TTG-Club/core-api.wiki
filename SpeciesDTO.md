@@ -137,6 +137,6 @@
     }
   },
   "features": ["light-bearer", "dark-vision", "languages"], // Array<"url"> from /api/v2/features/search
-  "tags": ['упавший', "пропащий", "приземливщийся"]
+  "tags": ["упавший", "пропащий", "приземливщийся"]
 }
 ```
